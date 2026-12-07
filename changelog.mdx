@@ -3,6 +3,7 @@ title: Changelog
 ---
 
 <Update label="October 2026" description="Unreleased" tags={["Bug Fix"]}>
+  - **AI assistants reconnect instead of going quiet.** When an assistant connected to Focuh loses its access, it now asks you to reconnect, instead of showing “Connected” while every request fails. A request it isn’t allowed to make no longer signs it out.
   - **Quieter startup.** Opening Focuh now shows a loading spinner while your session is checked, instead of a connection warning. Retry and diagnostics appear only if the connection check fails or times out.
 </Update>
 
