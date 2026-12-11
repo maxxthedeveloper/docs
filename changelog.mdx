@@ -2,6 +2,11 @@
 title: Changelog
 ---
 
+<Update label="December 2026" description="Unreleased" tags={["New Feature"]}>
+  - **Allow list: block everything except what you need.** In Settings → Blocking, choose Allow list under “During a Focuh session”, then add the websites and apps you need. While a session runs, every other website is blocked and every other app is hidden. Hidden apps aren’t closed, so you never lose unsaved work. Your browser stays open and each tab is checked against the list. New tabs, sign-in pages, Finder and System Settings always work. Switch back to Block list any time, and your allow list is kept.
+  - Needs Focuh for Mac 0.9.0 or later.
+</Update>
+
 <Update label="October 2026" description="Unreleased" tags={["Bug Fix"]}>
   - **AI assistants reconnect instead of going quiet.** When an assistant connected to Focuh loses its access, it now asks you to reconnect, instead of showing “Connected” while every request fails. A request it isn’t allowed to make no longer signs it out.
   - **Quieter startup.** Opening Focuh now shows a loading spinner while your session is checked, instead of a connection warning. Retry and diagnostics appear only if the connection check fails or times out.
